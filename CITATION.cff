@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "New Zealand and EU FTA: tariff commitments, line by line"
+version: "1.0"
+authors:
+  - family-names: Yadav
+    given-names: Anil
+    affiliation: RAOSCAFF
+    orcid: "https://orcid.org/0009-0008-9366-520X"
+  - name: RAOSCAFF
+    website: "https://raoscaff.com"
+url: "https://raoscaff.com/data"
+repository-code: "https://github.com/raoscaff-png/nz-eu-fta-tariff"
+license: CC-BY-4.0
+date-released: 2027-01-01
+keywords: [New Zealand, European Union, free trade agreement, tariff schedule, tariff rate quota, customs duty, trade policy, open data]
+abstract: "The EU's 9,534 and New Zealand's 7,926 tariff commitments at 8 digits under the Free Trade Agreement between the European Union and New Zealand, in force 1 May 2024, with base rates, staging categories and duty-free dates, plus the EU's yearly quotas. Built from the Official Journal and matched in full against a second, independent reading."

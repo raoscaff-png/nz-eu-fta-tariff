@@ -1,0 +1,32 @@
+ok   exit 0 (want 0)  unchanged: 0 failure(s); EU rows 9534, NZ rows 7926, quota rows 55
+ok   exit 1 (want 1)  EU line dropped: FAIL EU category counts differ from the contract
+ok   exit 1 (want 1)  EU line duplicated: FAIL EU 03049560: duplicate or out of order after 03049560
+ok   exit 1 (want 1)  two EU lines swapped: FAIL EU 01022921: duplicate or out of order after 01022929
+ok   exit 1 (want 1)  code lost its first zero: FAIL EU '1012100': code is not 8 digits
+ok   exit 1 (want 1)  empty description: FAIL EU 03069990: description empty or not at the end of the full description
+ok   exit 1 (want 1)  heading trail of another line: FAIL EU 03069990: the full description starts under another heading
+ok   exit 1 (want 1)  base rate missing: FAIL EU 02032990: base rate '' is malformed or does not fit category A
+ok   exit 1 (want 1)  compound rate cut short: FAIL EU 01022910: base rate '10,2 +' is malformed or does not fit category A
+ok   exit 1 (want 1)  entry-price line given a plain rate: FAIL EU 07020000: base rate '8,8' is malformed or does not fit category A (EP)
+ok   exit 1 (want 1)  undefined category: FAIL EU category counts differ from the contract
+ok   exit 1 (want 1)  category moved: FAIL EU category counts differ from the contract
+ok   exit 1 (want 1)  B3 given the wrong date: FAIL EU 02071110: treatment or date does not match category B3
+ok   exit 1 (want 1)  beef shown as duty free: FAIL EU 02011000: quota, date or treatment does not match category TRQ-1 Beef
+ok   exit 1 (want 1)  quota mark lost: FAIL EU 04051011: quota, date or treatment does not match category TRQ-5 Butter
+ok   exit 1 (want 1)  processed cheese quota mark lost: FAIL EU 04063010: quota '' does not belong with category B7
+ok   exit 1 (want 1)  quota mark on the wrong line: FAIL EU 01012100: quota 'TRQ-6' does not belong with category A
+ok   exit 1 (want 1)  honey split lost: FAIL EU 04090000: duplicate or out of order after 04090000
+ok   exit 1 (want 1)  unknown sector: FAIL EU 01061100: sector 'AGR'
+ok   exit 1 (want 1)  EU page out of range: FAIL EU 97060000: page 2955 out of range or order
+ok   exit 1 (want 1)  EU chapter relabelled: FAIL EU: chapters missing or not in the tariff: ['98']
+ok   exit 1 (want 1)  NZ line dropped: FAIL NZ: 7925 lines, expected 7926
+ok   exit 1 (want 1)  NZ line not duty free: FAIL NZ 02031100: every line is category A, duty free from entry into force
+ok   exit 1 (want 1)  NZ base rate garbled: FAIL NZ 02031100: base rate 'Fre'
+ok   exit 1 (want 1)  NZ lines swapped: FAIL NZ 01039100: duplicate or out of order after 01039200
+ok   exit 1 (want 1)  quota year dropped: FAIL TRQ-1: yearly quantities or duties differ from the contract
+ok   exit 1 (want 1)  quota volume wrong: FAIL TRQ-6: yearly quantities or duties differ from the contract
+ok   exit 1 (want 1)  calendar year off by one: FAIL TRQ-5: yearly quantities or duties differ from the contract
+ok   exit 1 (want 1)  butter in-quota duty wrong: FAIL TRQ-5: yearly quantities or duties differ from the contract
+ok   exit 1 (want 1)  unknown quota: FAIL unknown or missing quota
+ok   exit 1 (want 1)  source PDF altered: FAIL source file source/OJ_L_202400866_EN.pdf changed since build
+31/31 behaved as required

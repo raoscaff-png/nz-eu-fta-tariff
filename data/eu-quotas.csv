@@ -1,0 +1,56 @@
+quota,product,year,calendar_year,and_every_year_after,quantity_tonnes,weight_basis,in_quota_duty,page
+TRQ-1,Beef,0,2024,no,3333,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,1,2025,no,4286,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,2,2026,no,5238,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,3,2027,no,6190,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,4,2028,no,7143,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,5,2029,no,8095,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,6,2030,no,9048,carcass weight equivalent,"7,5 %",526
+TRQ-1,Beef,7,2031,yes,10000,carcass weight equivalent,"7,5 %",526
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,0,2024,no,4433,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,1,2025,no,5911,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,2,2026,no,7389,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,3,2027,no,8867,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,4,2028,no,10344,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,5,2029,no,11822,carcass weight equivalent,0 %,527
+TRQ-2,Fresh/Chilled Sheep and Goat Meat,6,2030,yes,13300,carcass weight equivalent,0 %,527
+TRQ-3,Frozen Sheep and Goat Meat,0,2024,no,8233,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,1,2025,no,10978,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,2,2026,no,13722,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,3,2027,no,16467,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,4,2028,no,19211,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,5,2029,no,21956,carcass weight equivalent,0 %,529
+TRQ-3,Frozen Sheep and Goat Meat,6,2030,yes,24700,carcass weight equivalent,0 %,529
+TRQ-4,Milk Powders,0,2024,no,5000,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,1,2025,no,6428,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,2,2026,no,7857,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,3,2027,no,9286,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,4,2028,no,10714,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,5,2029,no,12143,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,6,2030,no,13571,not stated,20 % of the MFN rate,530
+TRQ-4,Milk Powders,7,2031,yes,15000,not stated,20 % of the MFN rate,530
+TRQ-5,Butter,0,2024,no,5000,not stated,20 % of the MFN rate,531
+TRQ-5,Butter,1,2025,no,6428,not stated,15 % of the MFN rate,531
+TRQ-5,Butter,2,2026,no,7857,not stated,"13,33 % of the MFN rate",531
+TRQ-5,Butter,3,2027,no,9286,not stated,"11,64 % of the MFN rate",531
+TRQ-5,Butter,4,2028,no,10714,not stated,"9,98 % of the MFN rate",531
+TRQ-5,Butter,5,2029,no,12143,not stated,"8,32 % of the MFN rate",531
+TRQ-5,Butter,6,2030,no,13571,not stated,"6,66 % of the MFN rate",531
+TRQ-5,Butter,7,2031,yes,15000,not stated,5 % of the MFN rate,531
+TRQ-6,Cheese,0,2024,no,8333,not stated,0 %,534
+TRQ-6,Cheese,1,2025,no,10714,not stated,0 %,534
+TRQ-6,Cheese,2,2026,no,13095,not stated,0 %,534
+TRQ-6,Cheese,3,2027,no,15467,not stated,0 %,534
+TRQ-6,Cheese,4,2028,no,17857,not stated,0 %,534
+TRQ-6,Cheese,5,2029,no,20238,not stated,0 %,534
+TRQ-6,Cheese,6,2030,no,22619,not stated,0 %,534
+TRQ-6,Cheese,7,2031,yes,25000,not stated,0 %,534
+TRQ-7,Dairy PAPs and High Protein Whey,0,2024,no,1167,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,1,2025,no,1556,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,2,2026,no,1945,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,3,2027,no,2334,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,4,2028,no,2722,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,5,2029,no,3111,not stated,0 %,535
+TRQ-7,Dairy PAPs and High Protein Whey,6,2030,yes,3500,not stated,0 %,535
+TRQ-8,Sweetcorn,0,2024,yes,800,not stated,0%,536
+TRQ-9,Ethanol,0,2024,yes,4000,not stated,0%,537

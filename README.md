@@ -1,5 +1,7 @@
 # New Zealand and EU FTA: tariff commitments, line by line
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25858787.svg)](https://doi.org/10.5281/zenodo.25858787)
+
 Every tariff commitment in the Free Trade Agreement between the European Union and New Zealand (in force 1 May 2024), read from the Official Journal and put in three tables.
 
 - **The EU's schedule:** 9,534 tariff lines at 8 digits, each with its base rate, staging category, quota, and the date it is duty free for New Zealand goods.
@@ -76,7 +78,7 @@ Beef and sheep meat volumes are in carcass weight equivalent. Every year is in `
 
 ## How to cite
 
-Yadav, Anil and RAOSCAFF (2027). *New Zealand and EU FTA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://github.com/raoscaff-png/nz-eu-fta-tariff
+Yadav, Anil and RAOSCAFF (2027). *New Zealand and EU FTA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://doi.org/10.5281/zenodo.25858787
 
 ## Licence
 

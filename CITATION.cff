@@ -3,6 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "New Zealand and EU FTA: tariff commitments, line by line"
 version: "1.0"
+doi: 10.5281/zenodo.25858787
 authors:
   - family-names: Yadav
     given-names: Anil
